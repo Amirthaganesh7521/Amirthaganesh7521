@@ -11,7 +11,7 @@
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-amirthaganesh7521.github.io-00d2ff?style=flat-square&logo=githubpages&logoColor=white)](https://amirthaganesh7521.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-amirthaganesh7521.github.io-00d2ff?style=flat-square&logo=githubpages&logoColor=white)](https://amirthaganesh7521.github.io/portfolio/)
 &nbsp;
 [![Email](https://img.shields.io/badge/Email-amirthaganesh7521@gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:amirthaganesh7521@gmail.com)
 &nbsp;
